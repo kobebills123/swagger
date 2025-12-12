@@ -13,7 +13,7 @@
       "type": "apiKey",
       "name": "Authorization",
       "in": "header",
-      "description": "Enter your API key as: Bearer {token}"
+      "description": "Enter your API key as: Bearer test123"
     }
   },
   "security": [
@@ -73,3 +73,4 @@
     }
   }
 }
+
